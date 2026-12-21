@@ -15,5 +15,3 @@ contato@leandrofelix.dev.br
 
 **Finansee** — aplicação web pessoal de gestão financeira em monorepo TypeScript.  
 https://finansee.leandrofelix.dev.br/demo · https://github.com/leandrofelix-dev/finansee
-
-**FlexUC** — plataforma SaaS B2B em que atuo no dia a dia: omnichannel, CRM, protocolos, dashboards administrativos e chatbot.
